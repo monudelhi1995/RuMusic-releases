@@ -357,3 +357,102 @@
     justify-content: center;
   }
 }
+
+/* Android Auto guide */
+.ru-aa-steps {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: aa;
+}
+.ru-aa-steps li {
+  counter-increment: aa;
+  padding: 14px 14px 22px;
+  border-radius: 24px;
+  background: var(--sc-surface);
+  border: 1px solid #5c1616;
+}
+.ru-aa-steps img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+.ru-aa-steps h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  font-family: var(--sc-font-display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+.ru-aa-steps h3::before {
+  content: counter(aa);
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--ru-peach);
+  color: var(--ru-on-peach);
+  font-family: var(--sc-font-text);
+  font-size: 13px;
+  font-weight: 800;
+}
+.ru-aa-steps p,
+.ru-aa-after p {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--sc-ink-soft);
+}
+.ru-aa-steps b,
+.ru-aa-after b {
+  color: var(--sc-ink);
+}
+.ru-aa-after {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px 48px;
+  margin-top: 48px;
+}
+.ru-aa-after h3 {
+  font-family: var(--sc-font-display);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+}
+.ru-drive-copy > .button {
+  margin-top: 28px;
+}
+.ru-drive-copy > p + p {
+  margin-top: 14px;
+}
+.ru-faq details a {
+  color: var(--ru-peach);
+}
+@media (max-width: 1100px) {
+  .ru-aa-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .ru-aa-steps {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-inline: calc(-1 * var(--sc-gutter));
+    padding: 0 var(--sc-gutter) 16px;
+    scrollbar-color: #8c3b33 transparent;
+    scrollbar-width: thin;
+  }
+  .ru-aa-steps li {
+    flex: 0 0 72%;
+    scroll-snap-align: center;
+  }
+}

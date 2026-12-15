@@ -760,24 +760,128 @@
         <div class="ru-drive-copy">
           <h2 id="drive-title">YOUR MUSIC.<br /><em>ON THE DASHBOARD.</em></h2>
           <p>
-            RuMusic works with Android Auto. Because it is installed from
-            outside the Play Store, Android Auto needs a one-time switch before
-            it shows up:
+            RuMusic works with Android Auto: browse Home, search, and control
+            what is playing from the car screen or by voice.
           </p>
-          <ol class="ru-steps">
-            <li>
-              Open <b>Settings → Connected devices → Android Auto</b>. Scroll to
-              the bottom and tap <b>Version</b> about ten times to turn on
-              developer mode.
-            </li>
-            <li>
-              Tap <b>⋮ → Developer settings</b> and tick <b>Unknown sources</b>.
-            </li>
-            <li>
-              In <b>Customize launcher</b>, keep <b>RuMusic</b> ticked. It now
-              appears in the car's app dock.
-            </li>
-          </ol>
+          <p>
+            Android Auto only lists apps from the Play Store at first, so
+            RuMusic will not show up until you switch on
+            <b>Unknown sources</b> once. It takes about a minute.
+          </p>
+          <a class="button button-primary" href="#android-auto"
+            >Show me how <span aria-hidden="true">↓</span></a
+          >
+        </div>
+      </section>
+
+      <section
+        class="section-pad ru-aa"
+        id="android-auto"
+        aria-labelledby="aa-title"
+      >
+        <div class="ru-heading">
+          <h2 id="aa-title">ADD RUMUSIC TO<br /><em>ANDROID AUTO.</em></h2>
+          <p>
+            You do this once, on your phone. You don't need the car for it, and
+            nothing else in Android Auto changes.
+          </p>
+        </div>
+        <ol
+          class="ru-aa-steps"
+          tabindex="0"
+          aria-label="Six steps, horizontally scrollable on small screens"
+        >
+          <li>
+            <img
+              src="./img/aa/step-1.webp"
+              width="360"
+              height="884"
+              loading="lazy"
+              alt="Android Auto settings screen"
+            />
+            <h3>Open Android Auto settings</h3>
+            <p>On your phone open <b>Settings → Connected devices → Android Auto</b>. On some phones, search Settings for “Android Auto”.</p>
+          </li>
+          <li>
+            <img
+              src="./img/aa/step-2.webp"
+              width="360"
+              height="884"
+              loading="lazy"
+              alt="Android Auto settings scrolled to Version and permission info"
+            />
+            <h3>Tap Version ten times</h3>
+            <p>Scroll to the very bottom and tap <b>Version</b> about ten times, quickly.</p>
+          </li>
+          <li>
+            <img
+              src="./img/aa/step-3.webp"
+              width="360"
+              height="884"
+              loading="lazy"
+              alt="Allow development settings dialog with OK button"
+            />
+            <h3>Allow developer settings</h3>
+            <p>Android asks “Allow development settings?”. Tap <b>OK</b>.</p>
+          </li>
+          <li>
+            <img
+              src="./img/aa/step-4.webp"
+              width="360"
+              height="884"
+              loading="lazy"
+              alt="Android Auto menu with Developer settings"
+            />
+            <h3>Open Developer settings</h3>
+            <p>Tap <b>⋮</b> at the top right, then <b>Developer settings</b>.</p>
+          </li>
+          <li>
+            <img
+              src="./img/aa/step-5.webp"
+              width="360"
+              height="884"
+              loading="lazy"
+              alt="Developer settings list with Unknown sources ticked"
+            />
+            <h3>Tick Unknown sources</h3>
+            <p>Scroll down and tick <b>Unknown sources</b>. This is the switch that lets RuMusic appear.</p>
+          </li>
+          <li>
+            <img
+              src="./img/aa/step-6.webp"
+              width="360"
+              height="884"
+              loading="lazy"
+              alt="Customize launcher list with RuMusic ticked"
+            />
+            <h3>Turn RuMusic on</h3>
+            <p>Go back to Android Auto settings, open <b>Customize launcher</b> and make sure <b>RuMusic</b> is ticked.</p>
+          </li>
+        </ol>
+        <div class="ru-aa-after">
+          <div>
+            <h3>Now connect to your car</h3>
+            <p>
+              Plug in your phone or connect wirelessly. RuMusic appears in the
+              car's app list. If it is missing, unplug, restart the phone and
+              connect again.
+            </p>
+          </div>
+          <div>
+            <h3>Make it start by itself</h3>
+            <p>
+              In Android Auto settings, keep <b>Start music automatically</b>
+              on. In <b>Customize launcher</b>, untick the other music apps so
+              the car always resumes RuMusic.
+            </p>
+          </div>
+          <div>
+            <h3>Drive with your voice</h3>
+            <p>
+              Press the car's mic button and say “Hey Google, play lo-fi
+              <b>on RuMusic</b>”. The words “on RuMusic” matter.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -854,6 +958,15 @@
               RuMusic is installed directly instead of from an app store, so
               Android and Windows ask you to confirm. The files come from the
               RuMusic release page on GitHub.
+            </p>
+          </details>
+          <details>
+            <summary>RuMusic doesn't show up in Android Auto</summary>
+            <p>
+              Android Auto hides apps that are not from the Play Store until
+              you tick <b>Unknown sources</b> in its developer settings. Follow
+              the <a href="#android-auto">six steps above</a>, then reconnect
+              your phone to the car.
             </p>
           </details>
           <details>
