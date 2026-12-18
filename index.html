@@ -7,7 +7,7 @@
     <title>RuMusic: Music Player for Android, Android Auto &amp; Windows</title>
     <meta
       name="description"
-      content="RuMusic is a free, ad-free music player for YouTube Music on Android, Android TV, Android Auto and Windows. Background play, lyrics, downloads and voice control. Download the APK or installer."
+      content="RuMusic is a free, ad-free music player for YouTube Music on Android, iPhone, Android TV, Android Auto, Windows and Mac. Background play, lyrics, downloads and voice control. Download the APK, IPA or installer."
     />
     <meta property="og:site_name" content="RuMusic" />
     <meta property="og:title" content="RuMusic: your music, everywhere" />
@@ -53,10 +53,10 @@
             "@id": "https://monudelhi1995.github.io/RuMusic-releases/#app",
             "name": "RuMusic",
             "url": "https://monudelhi1995.github.io/RuMusic-releases/",
-            "description": "A free, ad-free music player for YouTube Music on Android, Android TV, Android Auto and Windows, with background play, synced lyrics, downloads and voice control.",
+            "description": "A free, ad-free music player for YouTube Music on Android, iPhone, Android TV, Android Auto, Windows and Mac, with background play, synced lyrics, downloads and voice control.",
             "image": "https://monudelhi1995.github.io/RuMusic-releases/img/og.jpg",
             "applicationCategory": "MultimediaApplication",
-            "operatingSystem": "Android 7.0 or later, Windows 10, Windows 11",
+            "operatingSystem": "Android 7.0 or later, iOS 15 or later, Windows 10, Windows 11, macOS 15 or later",
             "downloadUrl": "https://github.com/monudelhi1995/RuMusic-releases/releases/latest",
             "license": "https://www.gnu.org/licenses/gpl-3.0.html",
             "isBasedOn": "https://github.com/MetrolistGroup/Metrolist",
@@ -95,7 +95,7 @@
         <div class="ru-hero-copy">
           <p class="eyebrow">
             <span class="ru-eq" aria-hidden="true"><i></i><i></i><i></i></span>
-            FOR ANDROID, ANDROID TV, CAR &amp; WINDOWS
+            FOR ANDROID, IPHONE, TV, CAR, WINDOWS &amp; MAC
           </p>
           <h1 id="ru-title">RU<em>MUSIC</em></h1>
           <p class="ru-lead">
@@ -121,11 +121,24 @@
               ><svg aria-hidden="true">
                 <use href="./img/icons.svg#download" /></svg
               >Download for Android TV</a
+            ><a
+              class="button button-light"
+              href="https://github.com/monudelhi1995/RuMusic-releases/releases/latest/download/RuMusic-macos-arm64.dmg"
+              ><svg aria-hidden="true">
+                <use href="./img/icons.svg#download" /></svg
+              >Download for Mac</a
+            ><a
+              class="button button-light"
+              href="https://github.com/monudelhi1995/RuMusic-releases/releases/latest/download/RuMusic.ipa"
+              ><svg aria-hidden="true">
+                <use href="./img/icons.svg#download" /></svg
+              >Download for iPhone</a
             >
           </div>
           <p class="ru-note">
             Free. No ads. Android 7.0 or newer (APK, 14 MB) · Android TV · Windows 10 and 11
-            (installer, 166 MB).
+            (installer, 166 MB) · Mac with Apple silicon, macOS 15 or newer (DMG, 135 MB) ·
+            iPhone, iOS 15 or newer (IPA, 39 MB, install with AltStore or Sideloadly).
           </p>
           <a
             class="text-link ru-source"
@@ -285,7 +298,7 @@
             ><svg class="ru-i"><use href="./img/icons.svg#desktop" /></svg
           ></span>
           <h2>PC</h2>
-          <p>A full Windows app with media keys and Ctrl+K search.</p>
+          <p>A full app for Windows and Mac, with media keys and quick search.</p>
         </div>
       </section>
 
@@ -935,6 +948,29 @@
             <p class="ru-small">Windows 10 and 11.</p>
           </div>
           <div class="ru-card">
+            <span class="ru-icon"><svg class="ru-i"><use href="./img/icons.svg#desktop" /></svg></span>
+            <h3>Mac</h3>
+            <ol class="ru-steps">
+              <li>Download <b>RuMusic-macos-arm64.dmg</b> and open it.</li>
+              <li>Drag <b>RuMusic</b> into the <b>Applications</b> folder.</li>
+              <li>
+                Open RuMusic. If macOS says it can't check the app, go to
+                <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>.
+              </li>
+            </ol>
+            <a
+              class="button button-primary"
+              href="https://github.com/monudelhi1995/RuMusic-releases/releases/latest/download/RuMusic-macos-arm64.dmg"
+              ><svg aria-hidden="true"><use href="./img/icons.svg#download" /></svg
+              >Download for Mac · 135 MB</a
+            >
+            <p class="ru-small">
+              Macs with Apple silicon (M1 or newer), macOS 15 or newer. The app is not
+              notarized by Apple; Terminal users can instead run
+              <code>xattr -dr com.apple.quarantine /Applications/RuMusic.app</code>.
+            </p>
+          </div>
+          <div class="ru-card">
             <span class="ru-icon"><svg class="ru-i"><use href="./img/icons.svg#tv" /></svg></span>
             <h3>Android TV</h3>
             <ol class="ru-steps">
@@ -954,11 +990,20 @@
             <span class="ru-icon"><svg class="ru-i"><use href="./img/icons.svg#phone" /></svg></span>
             <h3>iPhone</h3>
             <ol class="ru-steps">
-              <li>The iPhone app is on its way.</li>
-              <li>Check back soon: it will appear here as <b>RuMusic.ipa</b>.</li>
+              <li>Install <b>AltStore</b> or <b>Sideloadly</b> on your computer and sign in with your Apple ID.</li>
+              <li>Download <b>RuMusic.ipa</b> and install it on your iPhone with that app.</li>
+              <li>On the iPhone, trust your Apple ID in <b>Settings → General → VPN &amp; Device Management</b>, then open RuMusic.</li>
             </ol>
-
-            <p class="ru-small">Coming soon.</p>
+            <a
+              class="button button-primary"
+              href="https://github.com/monudelhi1995/RuMusic-releases/releases/latest/download/RuMusic.ipa"
+              ><svg aria-hidden="true"><use href="./img/icons.svg#download" /></svg
+              >Download IPA · 39 MB</a
+            >
+            <p class="ru-small">
+              iOS 15 or newer. With a free Apple ID, AltStore or Sideloadly must
+              re-sign the app every 7 days.
+            </p>
           </div>
         </div>
       </section>
@@ -988,7 +1033,8 @@
             <summary>Why does my phone or PC warn me before installing?</summary>
             <p>
               RuMusic is installed directly instead of from an app store, so
-              Android and Windows ask you to confirm. The files come from the
+              Android, Windows and macOS ask you to confirm, and on iPhone it is
+              installed with AltStore or Sideloadly. The files come from the
               RuMusic release page on GitHub.
             </p>
           </details>
